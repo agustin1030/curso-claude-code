@@ -84,7 +84,7 @@ P graba en un ordenador virtual con la app real de escritorio, en español, con 
 1. Elegir el nombre de la agencia (propuestas en el kit).
 2. Decir qué va en el hueco del minuto 15: su producto, su comunidad o nada.
 3. Cuatro tomas cortas opcionales en su ordenador o su móvil, con su cuenta: crear cuenta y privacidad, la app del móvil, un conector y Cowork. P le dará la lista de pasos exacta. Sin ellas, esos capítulos van con webs oficiales.
-4. Grabarse leyendo el guion (unas 8.500 palabras) cuando esté cerrado.
+4. Grabarse leyendo el guion (unas 7.100 palabras: entre 50 y 55 minutos a ritmo de lectura natural) cuando esté cerrado.
 
 ## Orden de trabajo
 
