@@ -6,14 +6,14 @@ Son los archivos que salen en el curso. Con ellos haces lo mismo que en el víde
 
 ## Qué hay dentro
 
-- `agencia.md` · La ficha de Centralita Cero, la agencia del curso: qué vende, a quién, a qué precio y cómo habla.
+- `agencia.md` · La ficha de Centralita Cero, la agencia del curso: qué vende, a quién, a qué precio y cómo habla. (`agencia.txt` es la misma ficha, por si la necesitas en ese formato.)
 - `tarifas-trazaluz.pdf` · Las tarifas de un proveedor de mensajes: tres planes y su letra pequeña.
 - `anuncio-borrador.png` · El borrador de un anuncio. Está mal a propósito.
 - `facturas/` · Los gastos de la agencia de diciembre de 2026 y enero de 2027, en PDF.
 - `leads-sucios.csv` · Una lista de empresas, desordenada a propósito. Se abre con Excel: ciérrala sin guardar. Si sale en una sola columna o con letras raras, el archivo está bien.
 - `SOLUCION.md` · Lo que tiene que salir en cada ejercicio. Hazlo primero y mira después.
 
-Los archivos que acaban en `.md` son de texto: se abren con el Bloc de notas, o con TextEdit en un Mac. Si Claude no te deja subir `agencia.md`, haz una copia y llámala `agencia.txt`.
+Los archivos que acaban en `.md` son de texto: se abren con el Bloc de notas, o con TextEdit en un Mac. Si Claude no te deja subir `agencia.md`, usa `agencia.txt`: dice exactamente lo mismo.
 
 ## Qué archivo se usa en cada capítulo
 
