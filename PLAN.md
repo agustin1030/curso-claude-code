@@ -19,20 +19,22 @@
 | | Bloque | Función de Claude Code | Mini proyecto | Archivo que deja | Min |
 |---|---|---|---|---|---|
 | 0 | **Tráiler** | Claude Code en dos minutos | — | — | 2:00 |
-| 1 | **Empieza bien** | Instalar, pestaña Code, carpeta, permisos | Limpiar la lista de leads | `leads.csv` | 4:30 |
-| 2 | **Que te conozca** | Instrucciones, contexto, sesiones, modelo | ¿A quién escribo primero? | `agencia.md`, `top-10.csv` | 4:00 |
-| 3 | **Crea cosas reales** | Planificación, vista previa, señalar y deshacer | La calculadora de ahorro | `calculadora.html` | 4:30 |
-| 4 | **Enséñale tu método** | Skills | La skill `/primer-contacto` | la skill y `contactos/` | 3:30 |
-| 5 | **Que trabaje por ti** | Subagentes y tareas programadas | El seguimiento del lunes | `seguimientos/` y una tarea | 4:30 |
-| 6 | **Conecta tus apps** | Conectores (Gmail, calendario, CRM) | Borradores en tu Gmail | un borrador | 2:30 |
-| ★ | **Proyecto final** | Todo junto | El panel de captación | `panel.html` | 3:00 |
+| 1 | **Empieza bien** | Instalar, pestaña Code, carpeta, permisos | Limpiar la lista de leads | `leads.csv` | 5:15 |
+| 2 | **Que te conozca** | Instrucciones, contexto, sesiones, modelo | ¿A quién escribo primero? | `agencia.md`, `top-10.csv` | 5:00 |
+| 3 | **Crea cosas reales** | Planificación, vista previa, señalar y deshacer | La calculadora de ahorro | `calculadora.html` | 4:45 |
+| 4 | **Enséñale tu método** | Skills | La skill `/primer-contacto` | la skill y `contactos/` | 3:45 |
+| 5 | **Que trabaje por ti** | Subagentes y tareas programadas | El seguimiento del lunes | `seguimientos/` y una tarea | 4:15 |
+| 6 | **Conecta tus apps** | Conectores (Gmail, calendario, CRM) | Borradores en tu Gmail | un borrador | 2:15 |
+| ★ | **Proyecto final** | Todo junto | El panel de captación | `panel.html` | 2:45 |
 | | Cierre | | | | 0:30 |
-| | | | | **Total** | **29:00** |
+| | | | | **Total** | **30:30** |
 
 ## Nivel por nivel
 
 ### 0 · Tráiler: Claude Code en dos minutos
 Como el ejemplo del autor: rápido, con capturas reales de webs oficiales y la frase subrayada, memes y la escalera de niveles. Acaba en «esto era solo el tráiler». Guion en [`guion/intro.md`](guion/intro.md).
+
+_Los tiempos se ajustaron al escribir el guion (`guion/curso.md`): los dos primeros niveles llevan más pasos, porque es donde se pierde quien empieza._
 
 ### 1 · Empieza bien
 **Se enseña:** qué plan hace falta, descargar la app, la pestaña Code, elegir una carpeta, confiar en ella, escribir el primer encargo, el permiso (qué significa cada botón), ver lo que ha cambiado y deshacer.
