@@ -2,7 +2,11 @@
 
 _Lo mantiene P. Última actualización: borrador 1 del tráiler y borrador 1 del guion completo._
 
-## Dónde estamos
+## ⏸ En pausa: cambia la referencia
+
+El autor ha pedido seguir de cerca otro video de referencia: una guía de Claude **en general** (el chat, archivos, proyectos, conectores, skills, tareas y, al final, Claude Code), no solo de Claude Code. Hasta que P suba el plan nuevo, **E: no sigas con los encargos E1 a E5 ni con la ronda de revisión**; lo que hay abajo describe el plan anterior.
+
+## Dónde estábamos
 El curso es un **tutorial sobrio de Claude Code, con un caso B2B**. El plan está en `PLAN.md`. El **tráiler ya tiene un primer borrador montado** (1:39, con voz de muestra) y el autor lo tiene para verlo. El **guion de los seis niveles y el proyecto final está escrito** (`guion/curso.md`, 100 planos, unos 29 minutos). De esos niveles todavía no se ha grabado nada.
 
 ## Hecho
