@@ -1,0 +1,61 @@
+Empresa,Contacto,Email,Telefono,Sector,Empleados,Ciudad,Origen,Ultimo contacto,Estado,Notas
+Academia Idiolecto Norte,Beatriz Saiz,beatriz@idiolectonorte.example,600-55-50-62,Academia,16,Santander,feria madrid 2026,30 dic 2026,contactado,Las matrículas y las pruebas de nivel se piden por teléfono
+clínica oftalmológica miralba,Carmen Iriarte,carmen@oftalmiralba.example,600-55-50-75,Clínica oftalmológica,45,Bilbao,Linkedin,8 ene 2027,propuesta,Las citas se piden por teléfono; tres personas en recepción solo para eso
+Asador El Rescoldal,Rosa Monterde,rosa@elrescoldal.example,600-55-50-05,Hostelería,20,Ávila,feria,8 ene 2027,nuevo,Reservas por una plataforma que ya pagan
+Logística Portuaria Garbí,Ramón Sanchis,,+34 600 555 039,Logística,180,Valencia,LinkedIn,08/01/2027,contactado,"Quieren automatizar albaranes, no la atención"
+Imprenta Digital Marcagua,Sonia Pardo,sonia@marcagua.example,+34 600 555 027,Imprenta,11,León,Formulario web,30/12/2026,ganado,Proyecto pequeño de presupuestos; ya en marcha
+Clínica Oftalmológica Miralba,Carmen Iriarte,carmen@oftalmiralba.example,600-55-50-75,Clínica oftalmológica,45,Bilbao,Linkedin,8 ene 2027,propuesta,Las citas se piden por teléfono; tres personas en recepción solo para eso
+Gestoría Urdiales y Coto,Pau Vidiella (Socio),pau@urdialesycoto.example,+34 600 555 034,Gestoría,11,Oviedo,Recomendación,08/01/2027,nuevo,Los presupuestos salen por correo y tardan dos o tres días
+,,,,,,,,,,
+Fisio Centro Arraclán,Diego Pastor - Propietario,diego@fisioarraclan.example,600555040,Fisioterapia,4,Valladolid,Feria,2027-01-05,nuevo,Él mismo coge el teléfono entre sesiones
+Carpintería Metálica Fragua Norte,Santi Lasa,,+52 55 5550 0145,Industria,16,Monterrey (México),Feria,30/12/2026,ganado,
+Botánica Savia,Leo Marchena / Fundador,leo@botanicasavia.example,+34 600 555 020,Tienda online,3,Cádiz,Formulario web,05/01/2027,nuevo,Plantas por internet
+CENTRO MÉDICO ALFÉIZAR,Rocío Paz,rocio@centroalfeizar.example,+54 11 5550 0147,Centro médico,40,Buenos Aires (Argentina),Formulario web,8 ene 2027,respondió,Turnos por teléfono
+Policlínica Torrejara,Víctor Gallardo,victor@policlinicatorrejara.example,600555076,Policlínica,75,Cáceres,Form web,2027-01-05,reunión,Citas por teléfono; quieren probar primero en una especialidad
+Gestoría Zarzalonga,Julián Herraiz,julian@gestoriazarzalonga.example,+34 600 555 093,Gestoría,6,Segovia,Recomendación,30/12/2026,respondió,Presupuestos por correo
+Despacho Ferrán Olmedilla Abogados,Elena Prat,elena@ferranolmedilla.example,600555059,Despacho de abogados,18,Madrid,linkedin,2026-12-21,contactado,La primera consulta se pide por teléfono; no tienen agenda en la web
+Asesoría Fiscal Brezo,Andrés Pombo,,600-55-50-82,Asesoría,30,Lugo,Feria,5 ene 2027,nuevo,
+Clínica Dental Benicalma,"Joan Ferrandis, Propietario",joan@dentalbenicalma.example,+34 600 555 029,Clínica dental,7,Castellón de la Plana,Recomendación,08/01/2027,nuevo,Citas por teléfono
+Despacho Ferrán Olmedilla  Abogados,Elena Prat,elena@ferranolmedilla.example,600555059,Despacho de abogados,18,Madrid,linkedin,2026-12-21,contactado,La primera consulta se pide por teléfono; no tienen agenda en la web
+Retal e Hilo,Noelia Vega,noelia@retalehilo.example,+34 600 555 096,Tienda online,4,Gijón,Formulario web,08/01/2027,contactado,Tienda de telas por internet
+Inmobiliaria Tapialba,manuel cobos,manuel@tapialba.example,+34 600 555 079,Inmobiliaria,12,Córdoba,Formulario web,07/01/2027,nuevo,Las visitas se conciertan por teléfono
+Despacho Quintanar Abogados,Lucía Quintanar,lucia@quintanarabogados.example,+34 600 555 026,Despacho de abogados,9,Toledo,LinkedIn,28/12/2026,contactado,
+Almacenes Logísticos Dársena Sur,Patricia Luque,patricia@darsenasur.example,600555025,Logística,320,Algeciras,LinkedIn,2027-01-08,propuesta,Tienen equipo propio de sistemas
+Grupo Veterinario Cornamusa,Silvia Roig,silvia@grupocornamusa.example,600-55-50-98,Clínica veterinaria,140,Barcelona,linkedin ,5 ene 2027,contactado,Catorce clínicas; citas por teléfono en cada una
+,,,,,,,,,,
+Asesoría Laboral Zumelarra,Gorka Zumelarra,gorka@asesoriazumelarra.example,600555023,Asesoría,62,Vitoria,Feria,2027-01-08,reunión,Citas por teléfono y por correo
+Gimnasio Anacrusa,Dani Rueda,dani@gimnasioanacrusa.example,600555073,Deporte,13,Badajoz,web,2027-01-05,nuevo,Altas y bajas con una aplicación propia
+Centro Podológico Bermeja,Propietario: Óscar Lledó,oscar@podologiabermeja.example,600555008,Podología,8,Murcia,Feria,2027-01-07,contactado,"Solo dan cita por teléfono, en horario de mañana"
+Ferretería Industrial Tornasol,Jaime Ortuño,jaime@@ferreteriatornasol.example,600-55-50-58,Comercio,33,Albacete,Feria,5 ene 2027,contactado,Pedidos por teléfono de clientes de siempre
+Academia de Oposiciones Bedelia,Irene Cuéllar,irene(arroba)oposicionesbedelia.example,+34 600 555 078,Academia,24,Salamanca,Formulario web,08/01/2027,nuevo,Informan de cada curso por teléfono
+FISIOTERAPIA ALCORCE,Iván Robles,ivan@fisioalcorce.example,600555003,Fisioterapia,9,Zaragoza,LinkedIn,2027-01-08,contactado,"Dan cita por WhatsApp, a mano, entre paciente y paciente"
+Gestoria Zarzalonga S.L.,Julián Herraiz,julian@gestoriazarzalonga.example,+34 600 555 093,Gestoría,6,Segovia,Recomendación,30/12/2026,respondió,Presupuestos por correo
+Abogados Valdequira y Mota,Camila Mota,"camila@valdequiraymota,example",+57 601 555 0185,Despacho de abogados,25,Bogotá (Colombia),LinkedIn,2027-01-08,nuevo,Consultas por teléfono
+Óptica y Audiología Retinalba,Raúl Espejo,raul@retinalba.example,600-55-50-42,Óptica,19,Logroño,Feria,5 ene 2027,contactado,Las revisiones se piden por teléfono
+Clínica Dental Maravel,Laura Mengual - Directora,laura@dentalmaravel.example,+34 600 555 092,Clínica dental,14,Valencia,feria,05/01/2027,nuevo,Dan las citas solo por teléfono; a mediodía pierden llamadas
+Bufete Carvajal Etxarri,Ainhoa Etxarri / Socia,ainhoa@carvajaletxarri.example,600555051,Despacho de abogados,12,Pamplona,Formulario web,2026-12-30,contactado,Las citas se piden por correo y se confirman una a una
+Autoescuela Dueravía,MAITE SANZ,maite@autoescueladueravia.example,600-55-50-77,Formación,7,Soria,Recomendación,7 ene 2027,respondió,
+Gestoría Ribagorza,Pilar Abad,pilar@gestoriaribagorza.example,600555006,Gestoría,13,Huesca,Linkedin,2026-12-02,perdido,Acaban de contratar un asistente de citas con otra empresa
+Clínica Veterinaria Trébol Azul,Marta Soler,marta @ vettrebolazul.example,600-55-50-31,Clínica veterinaria,22,Málaga,formulario,7 ene 2027,respondió,Dos sedes; todas las citas entran por teléfono
+Taller Mecánico Hermanos Gurpilaga,Koldo Gurpilaga,koldo@tallergurpilaga.example,600555038,Taller,6,San Sebastián,FERIA,2027-01-05,nuevo,
+Asesoría Lindaraja,"Rubén Canet, Director",ruben@asesorialindaraja.example,600-55-50-69,Asesoría,26,Granada,Feria Madrid,5 ene 2027,reunión,Atienden citas por teléfono y por correo; una persona solo para eso
+Gestoría Almenar Ros,Sergio Almenar,sergio@almenarros.exmaple,+34 600 555 030,Gestoría,15,Tarragona,Recomendación,05/01/2027,nuevo,Preparan a mano cada presupuesto de traspaso y lo mandan por correo
+,,,,,,,,,,
+Clínica Estética Lumbre,Paula Ferri (Directora),paula@esteticalumbre.example,600555009,Clínica estética,10,Alicante,LinkedIn,2026-12-11,perdido,Ya usan una reserva online y están contentas
+CLINICA DENTAL MARAVEL S.L.,Laura Mengual - Directora,laura@dentalmaravel.example,+34 600 555 092,Clínica dental,14,Valencia,feria,05/01/2027,nuevo,Dan las citas solo por teléfono; a mediodía pierden llamadas
+clínica dermatológica sotavento,Nuria Beltrán,nuria@dermasotavento.example,+34 600 555 086,Clínica dermatológica,31,Las Palmas de Gran Canaria,Formulario web,08/01/2027,nuevo,Citas por teléfono; lista de espera apuntada en una hoja
+Xifrell Software Contable,Álex Torrent,alex@xifrellsoft.example,600-55-50-55,Software,28,Barcelona,LinkedIn,7 dic 2026,perdido,Están haciendo su propio asistente
+Hotel Rural Valdeloso,Ignacio Bravo,,+34 600 555 066,Turismo,9,Teruel,Formulario web,17/12/2026,perdido,Las reservas entran por portales
+distribuciones alimentarias becerril,Esther Polo,esther@distribecerril.example,600555081,Distribución,210,Palencia,LinkedIn,2027-01-08,nuevo,
+Clínica Fisio Coirón,matías araya,matias@fisiocoiron.example,+56 2 5550 0143,Fisioterapia,12,Santiago (Chile),Formulario web,08/01/2027,nuevo,Horas por teléfono
+VIAJES QUILLAMAR,Cristina Mora,cristina@viajesquillamar.example,+51 1 555 0197,Turismo,8,Lima (Perú),Formulario web,7 ene 2027,propuesta,Todo lo venden por internet
+Clínica Dental Ojeda Brull,Tomás Ojeda,tomas@ojedabrull.example,600-55-50-54,Clínica dental,58,Sevilla,LINKEDIN,8 ene 2027,respondió,Cuatro sedes; las citas entran por una sola centralita que no da abasto
+Clínica Dental Ríos del Sur,FERNANDA QUIRARTE,fernanda@dentalriosdelsur.example,+52 55 5550 0188,Clínica dental,20,Guadalajara (México),Formulario web,08/01/2027,nuevo,Citas por teléfono y WhatsApp
+Reformas Integrales Albanega,Alberto Marín (Gerente),alberto@reformasalbanega.example,600555022,Reformas,14,Almería,Recomendación,2027-01-05,respondió,"Presupuestos de obra, siempre con visita en persona"
+Cestas Urdimbrera,Olga Rey - Fundadora,olga@cestasurdimbrera.example,600-55-50-37,Tienda online,5,A Coruña,Formulario web,7 ene 2027,nuevo,Venden solo por internet; no atienden teléfono
+RETAL E HILO,Noelia Vega,noelia@retalehilo.example,+34 600 555 096,Tienda online,4,Gijón,Formulario web,08/01/2027,contactado,Tienda de telas por internet
+Estudio de Arquitectura Tabanera,Clara Tabanera,clara@estudiotabanera.example,600-55-50-52,Arquitectura,9,Burgos,recomendacion,7 ene 2027,propuesta,"Presupuestos a mano, uno a uno"
+Librería Papelería Tejuelo,Inés Calvo,ines@libreriatejuelo.example,600555012,Comercio,5,Cuenca,Recomendado,2027-01-08,nuevo,
+TRANSPORTES RUIDALBA EXPRÉS,Mercedes Lara,mercedes@ruidalbaexpres.example,600-55-50-64,Logística,95,Ciudad Real,LinkedIn,8 ene 2027,nuevo,
+Óptica y Audiología Retinalba ,Raúl Espejo,raul@retinalba.example,600-55-50-42,Óptica,19,Logroño,Feria,5 ene 2027,contactado,Las revisiones se piden por teléfono
+Correduría de Seguros Palmeralba,Gerente: Hugo Maciá,hugo@palmeralbaseguros.example,600555016,Correduría de seguros,17,Elche,LinkedIn,2027-01-05,respondió,Los presupuestos de póliza se hacen a mano y van por correo

@@ -18,7 +18,7 @@ Un video de unos 30 minutos: **un tutorial útil de Claude Code en español**, p
 | | **P · Producción** (Claude Code) | **E · Editorial** (el otro agente) |
 |---|---|---|
 | Hace | Graba la app de verdad, captura webs, anima, monta y renderiza. Escribe el plan y el guion. Comprueba cada dato en la app real y en la documentación oficial. | Hace sus **encargos** (kit de práctica, investigación, empaquetado, chuleta, cortos) y **revisa** como espectador exigente. |
-| Es dueño de | `PLAN.md`, `guion/`, `ESTADO.md`, `revision/respuestas.md` | `kit/`, `investigacion/`, `empaquetado/`, `promo/`, `revision/ronda-*.md` |
+| Es dueño de | `PLAN.md`, `guion/`, `ESTADO.md`, `kit-curso/`, `revision/respuestas.md` | `kit/`, `investigacion/`, `empaquetado/`, `promo/`, `revision/ronda-*.md` |
 
 ## 3. La regla que evita pisarse
 
