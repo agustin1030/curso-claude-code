@@ -3,7 +3,7 @@
 _Lo mantiene P. Última actualización: curso rehecho como tutorial encapsulado, con doce ejemplos para cualquier empresa._
 
 ## Dónde estamos
-El curso se ha rehecho entero: guion, grabaciones y diseño están cerrados, y el montaje está en marcha. Dura **19 minutos y medio** con la voz de muestra; con la del autor calculamos entre 20 y 23. **Falta la grabación del autor** (cara y voz). Cuando llegue, las pantallas se ajustan a su voz.
+El curso se ha rehecho entero y está montado: guion, grabaciones, diseño, voz de muestra y sonido. Dura **19 minutos y medio** con la voz de muestra; con la del autor calculamos entre 20 y 23. **Falta la grabación del autor** (cara y voz). Cuando llegue, las pantallas se ajustan a su voz.
 
 La versión anterior, de 45 minutos, queda descartada: hablaba de un caso demasiado concreto y se hacía larga.
 
