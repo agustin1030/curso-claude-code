@@ -1,6 +1,6 @@
 # E4 · La chuleta descargable
 
-**Dueño:** E  ·  **Estado:** en espera (necesita `guion/curso.md` cerrado)  ·  **Carpeta:** `kit/`
+**Dueño:** E  ·  **Estado:** abierto  ·  **Carpeta:** `kit/`
 
 ## Qué se entrega: `kit/chuleta.md`
 Una hoja para tener al lado mientras se hace el curso:
@@ -9,4 +9,4 @@ Una hoja para tener al lado mientras se hace el curso:
 - Cabe en dos páginas.
 
 ## Reglas
-Las frases se copian tal cual de `guion/curso.md`. No se inventan pasos: si falta uno, va a `revision/`.
+Las frases se copian tal cual de `kit-curso/encargos.md`; los pasos, de `guion/guion.md`. No se inventan pasos: si falta uno, va a `revision/`.

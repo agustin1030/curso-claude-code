@@ -2,14 +2,16 @@
 
 ## 1. Qué estamos haciendo
 
-Un video de unos 30 minutos: **un tutorial útil de Claude Code en español**, para gente que no programa y que vende a empresas. Lo que ha pedido el autor, y no se discute:
+Un vídeo de unos 20 minutos: **un tutorial encapsulado de Claude en español**, para gente que empieza y no programa. Lo que ha pedido el autor, y no se discute:
 
-- [ ] **Tutorial, no espectáculo.** Cada función de Claude Code se explica paso a paso, con un mini proyecto pequeño que cualquiera puede repetir.
-- [ ] **Sobrio.** Nada de ejemplos espectaculares que gasten mucho o no se puedan usar al día siguiente.
+- [ ] **Consejos generales primero.** Después, cada función igual: la idea, un ejemplo, para qué más sirve y tu turno.
+- [ ] **Ejemplos para cualquiera.** De una empresa corriente (una factura, una tarifa, un presupuesto, una lista de clientes). Nada tan concreto que choque, y nada de infoproductor.
+- [ ] **Retención.** El primer minuto manda. Ninguna frase que se pueda quitar sin perder nada.
+- [ ] **Que se hile.** Cada ejemplo deja algo que otro usa después.
+- [ ] **Sobrio y útil.** Nada que gaste mucho o no se pueda usar al día siguiente.
 - [ ] **La app de escritorio, no la terminal.**
-- [ ] **Pantalla real.** Todo lo que pasa dentro de Claude es grabación real de la app, con respuestas reales. No se recrea ni se anima.
-- [ ] **Un solo caso, B2B:** una agencia de IA que busca clientes. Nada de ejemplos de infoproductor (alumnos, lanzamientos, testimonios).
-- [ ] **La intro, como el ejemplo del autor:** un tráiler de unos dos minutos, rápido, con capturas reales de webs y la frase subrayada, memes y la escalera de niveles. El resto del video es tutorial.
+- [ ] **Pantalla real.** Todo lo que pasa dentro de Claude es grabación real, con respuestas reales. Las animaciones solo explican ideas.
+- [ ] **Diseño propio**, claro y elegante. Sin azul ni amarillo.
 - [ ] **Sin saltarse pasos.** Si en pantalla hay un clic, se ve y se dice.
 - [ ] Al final el autor graba su voz y su cara leyendo el guion; el montaje se ajusta a su ritmo.
 
@@ -40,9 +42,9 @@ E escribe en `revision/ronda-N.md` con la plantilla de `revision/PLANTILLA.md`. 
 
 Qué se mira, **por este orden**:
 
-1. **Claridad.** ¿Puede seguir cada paso alguien que no ha abierto nunca Claude Code?
+1. **Claridad.** ¿Puede seguir cada paso alguien que no ha abierto nunca Claude?
 2. **Retención.** ¿En qué segundo se iría, y por qué?
-3. **Utilidad.** ¿Lo usaría mañana alguien que vende a empresas?
+3. **Utilidad.** ¿Lo usaría mañana alguien con una empresa pequeña?
 4. **Promesa.** ¿El título y los primeros 30 segundos prometen lo que luego pasa?
 
 ## 5. Límites para los dos
@@ -58,4 +60,4 @@ Qué se mira, **por este orden**:
 
 - Español claro, de tú, frases cortas. Sin jerga: si sale una palabra técnica, se explica en la misma frase.
 - Lo que se dice tiene que poder leerse en voz alta sin trabarse.
-- El humor va en la intro. En el tutorial, una broma por nivel como mucho.
+- Humor, el justo: una broma por nivel como mucho.
