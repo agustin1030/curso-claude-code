@@ -7,7 +7,7 @@
 2. **Tres ideas de miniatura**, descritas (qué se ve, qué dos o tres palabras lleva). Sin generar imágenes.
 3. **Comentario fijado.**
 
-P ya tiene la descripción (con capítulos y encargos) y propone dos títulos para enfrentar: «Claude desde cero: tutorial completo con 12 ejemplos» y «Le pedí a Claude que hiciera su propio tutorial (y aprenderás a usarlo desde cero)». Ayuda: cinco mejores, con el motivo.
+P ya tiene la descripción (con capítulos y encargos) y propone dos títulos para enfrentar: «Claude desde cero: el tutorial completo (20 ejemplos)» y «Todo lo que sabe hacer Claude, en una tabla». Ayuda: cinco mejores, con el motivo.
 
 ## Reglas
 - La promesa del título tiene que cumplirse en los primeros 30 segundos del video.

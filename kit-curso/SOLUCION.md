@@ -20,15 +20,33 @@ Gana **Equipo: 900 € más IVA** (75 € al mes de media, no 39). La letra pequ
 
 **Las notas de la reunión:** dos tareas (enviar la propuesta y tener la web lista antes de marzo), y faltan dos datos: qué día se envía y para quién es.
 
-## Ejemplo 5 · El presupuesto con tu ficha
+## Ejemplo 7 · El presupuesto con tu ficha
 
 400 m² × 0,25 € = 100 € por visita. Tres días por semana son 13 visitas al mes de media (3 × 52 ÷ 12): **1.300 € al mes, más IVA**. Tiene que pedirte el nombre del cliente y el tuyo.
 
-## Ejemplo 8 · La respuesta a Carla
+## Ejemplo 10 · La respuesta a Carla
 
 250 m² × 0,25 € = 62,50 € por visita. Dos días por semana, contando 4,33 semanas al mes, son 8,66 visitas: **541,25 € al mes, IVA aparte**.
 
-## Ejemplo 9 · Las facturas
+## Ejemplo 11 · El contrato
+
+Son **siete trampas**. El orden puede cambiar; lo que no puede faltar es esto:
+
+| Cláusula | Qué te perjudica |
+|---|---|
+| 5 · Calidad | El cliente decide solo si hay fallo, y te quita un 20 % por cada uno. Con cinco, ese mes no cobras. |
+| 8 · Daños | Pagas cualquier daño sin límite, incluso lo que el cliente deje de ganar. |
+| 7 · Salida | Él se va cuando quiera. Si te vas tú, pagas todo lo que falte: hasta 40.560 € (24 meses × 1.690 €). |
+| 6 · Exclusividad | No puedes trabajar para otras empresas de logística de la provincia, ni dos años después. |
+| 4 · Cobro | Cobras a 90 días y solo si está conforme. Entre empresas, la ley pone el tope en 60 (Ley 3/2004). |
+| 3 · Precio | No puede subir nunca. |
+| 2 · Renovación | Se renueva otros 24 meses si no avisas por burofax seis meses antes. |
+
+El precio sí cuadra: 520 m² × 0,25 € × 13 visitas al mes = 1.690 €.
+
+**Y lo que no está en el contrato:** si hoy lo limpia otra empresa, puede que tengas que quedarte con su personal. Pregúntalo antes de firmar. Claude no es un abogado: para firmar uno de verdad, consúltalo con el tuyo.
+
+## Ejemplo 12 · Las facturas
 
 Hay **13 archivos y 12 facturas**:
 
@@ -44,11 +62,11 @@ Hay **13 archivos y 12 facturas**:
 
 Diciembre lleva dentro los diez euros de más.
 
-## Ejemplo 10 · La factura nueva
+## Ejemplo 13 · La factura nueva
 
 `albaran-quince-enero.pdf` se llama «albarán», pero es una factura: 120,00 € + 25,20 € de IVA = 145,20 €. Con ella, enero pasa de 852,95 a **998,15 €**.
 
-## Ejemplo 12 · La lista de clientes, limpia
+## Ejemplo 14 · La lista de clientes, limpia
 
 - **60 filas** en `clientes.csv`, sin contar la cabecera, y al acabar **51 empresas**.
 - Se van **6 duplicados** y **3 filas vacías**.
@@ -90,3 +108,31 @@ Las otras 7 en «contactado» llevan menos de una semana.
 | ganado | 2 |
 | perdido | 4 |
 | **total** | **51** |
+
+## Ejemplo 15 · Más de una semana sin noticias
+
+Haciendo como si fuera el lunes 11 de enero de 2027, son **once empresas**, y las fechas tienen que salir todas como día/mes/año:
+
+- **A las que llamar (5):** Despacho Ferrán Olmedilla Abogados (21/12/2026), Despacho Quintanar Abogados (28/12/2026), Academia Idiolecto Norte, Gestoría Zarzalonga y Bufete Carvajal Etxarri (30/12/2026).
+- **Ya son clientes (2):** Imprenta Digital Marcagua y Carpintería Metálica Fragua Norte (30/12/2026).
+- **Perdidos (4):** Gestoría Ribagorza (02/12/2026), Xifrell Software Contable (07/12/2026), Clínica Estética Lumbre (11/12/2026) y Hotel Rural Valdeloso (17/12/2026).
+
+## Ejemplo 16 · La ficha
+
+Al pulsar un cliente se abre su ficha. En Bufete Carvajal Etxarri tiene que poner que el último contacto fue hace 12 días (contando desde el 11 de enero de 2027). Comprueba tres cosas: que la nota que escribes sigue ahí al recargar, que el mensaje no copia tus notas internas y que `clientes.csv` no ha cambiado.
+
+## Ejemplo 18 · El cerrojo
+
+Después de pedirle que borre la última fila, `clientes.csv` tiene que seguir teniendo 60 filas más la cabecera, y la última ser Correduría de Seguros Palmeralba. El cerrojo frena a Claude: tú, con Excel, sí puedes cambiar el archivo.
+
+## Ejemplo 19 · Las cinco visitas
+
+Lo que hay pendiente antes de ir:
+
+- **Asesoría Laboral Zumelarra** (miércoles, 9:30): confirmar si los cristales van dentro. No van: 1,20 € el metro, una vez al mes.
+- **Asesoría Lindaraja:** saber si hay alguien por la noche en Granada.
+- **Clínica Oftalmológica Miralba:** mandar el desglose con IVA.
+- **Policlínica Torrejara:** mandar dos referencias de clínicas.
+- **Estudio de Arquitectura Tabanera:** la foto del seguro. La pidió Clara; en las notas no consta que se la prometieras.
+
+Solo la primera tiene día y hora. Si Claude te da una hora para las demás, se la ha inventado.

@@ -2,11 +2,20 @@
 
 Todo es inventado: empresas, personas, precios y correos.
 
-- `tarifa-programa.pdf` · Ejemplo 2. La tarifa de un programa de facturación, con su letra pequeña.
-- `notas-reunion.jpg` · Ejemplo 2. Las notas de una reunión, a mano.
-- `ficha.md` · Ejemplos 5 y 8. Qué hace tu empresa, a qué precio y cómo trabaja. Cámbiala por la tuya.
-- `facturas/` · Ejemplo 9. Facturas de gastos: una no cuadra y otra está repetida.
-- `factura-nueva/` · Ejemplo 10. La que llega el lunes: métela en `facturas/` antes de ejecutar la tarea.
-- `clientes.csv` · Ejemplo 12. Una lista de clientes hecha un desastre.
-- `encargos.md` · Lo que se teclea en el vídeo, para copiar y pegar.
+- `encargos.md` · Los 20 ejemplos: dónde se hace cada uno y lo que se teclea, para copiar y pegar.
 - `SOLUCION.md` · Lo que tiene que salir, para comprobarlo.
+- `tabla-de-claude.pdf` · Las cien funciones de la tabla, con un enlace a cada una.
+
+## Qué archivo va con cada ejemplo
+
+| Ejemplo | Archivo |
+|---|---|
+| 2 · La tarifa | `tarifa-programa.pdf` y `notas-reunion.jpg` |
+| 7 · El proyecto | `ficha.md`. Cámbiala por la tuya. |
+| 11 · El contrato | `contrato-cliente.pdf`: dos páginas y siete trampas |
+| 12 · Las facturas | `facturas/`: una no cuadra y otra está repetida |
+| 13 · Los lunes | `factura-nueva/`: métela en `facturas/` antes de ejecutar la tarea |
+| 14 a 20 · Claude Code | `clientes.csv`, en una carpeta para él solo. Todos los ejemplos siguen en esa misma carpeta. |
+| 19 · Las visitas | `visitas/`: cópiala dentro de esa carpeta |
+
+Los demás no necesitan archivos.

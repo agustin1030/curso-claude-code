@@ -1,0 +1,9 @@
+De: Rubén Canet <ruben@lindaraja.example>
+Para: hola@tuempresa.example
+Fecha: 05/01/2027
+Asunto: Horario
+
+Buenos días:
+Nosotros salimos a las ocho de la tarde, así que por la mañana no nos encaja: a las siete ya hay gente. ¿Podría ser de ocho a diez de la noche?
+Rubén Canet
+Director
